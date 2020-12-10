@@ -3,3 +3,5 @@
 [二、一切都是对象](https://github.com/yuanym123/java-notes/wiki/%E4%B8%80%E5%88%87%E9%83%BD%E6%98%AF%E5%AF%B9%E8%B1%A1)
 
 [三、操作符](https://github.com/yuanym123/java-notes/wiki/%E6%93%8D%E4%BD%9C%E7%AC%A6)
+
+[四、控制执行流程](https://github.com/yuanym123/java-notes/wiki/%E6%8E%A7%E5%88%B6%E6%89%A7%E8%A1%8C%E6%B5%81%E7%A8%8B)
