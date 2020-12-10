@@ -7,3 +7,5 @@
 [四、控制执行流程](https://github.com/yuanym123/java-notes/wiki/%E6%8E%A7%E5%88%B6%E6%89%A7%E8%A1%8C%E6%B5%81%E7%A8%8B)
 
 [五、初始化与清理](https://github.com/yuanym123/java-notes/wiki/%E5%88%9D%E5%A7%8B%E5%8C%96%E4%B8%8E%E6%B8%85%E7%90%86)
+
+[六、访问权限控制](https://github.com/yuanym123/java-notes/wiki/%E8%AE%BF%E9%97%AE%E6%9D%83%E9%99%90%E6%8E%A7%E5%88%B6)
