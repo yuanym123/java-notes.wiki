@@ -11,3 +11,5 @@
 [六、访问权限控制](https://github.com/yuanym123/java-notes/wiki/%E8%AE%BF%E9%97%AE%E6%9D%83%E9%99%90%E6%8E%A7%E5%88%B6)
 
 [七、复用类](https://github.com/yuanym123/java-notes/wiki/%E5%A4%8D%E7%94%A8%E7%B1%BB)
+
+[八、多态](https://github.com/yuanym123/java-notes/wiki/%E5%A4%9A%E6%80%81)
