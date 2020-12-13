@@ -13,3 +13,5 @@
 [七、复用类](https://github.com/yuanym123/java-notes/wiki/%E5%A4%8D%E7%94%A8%E7%B1%BB)
 
 [八、多态](https://github.com/yuanym123/java-notes/wiki/%E5%A4%9A%E6%80%81)
+
+[九、接口](https://github.com/yuanym123/java-notes/wiki/%E6%8E%A5%E5%8F%A3)
