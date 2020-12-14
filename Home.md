@@ -15,3 +15,5 @@
 [八、多态](https://github.com/yuanym123/java-notes/wiki/%E5%A4%9A%E6%80%81)
 
 [九、接口](https://github.com/yuanym123/java-notes/wiki/%E6%8E%A5%E5%8F%A3)
+
+[十、内部类](https://github.com/yuanym123/java-notes/wiki/%E5%86%85%E9%83%A8%E7%B1%BB)
