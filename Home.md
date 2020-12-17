@@ -21,3 +21,5 @@
 [十一、持有对象](https://github.com/yuanym123/java-notes/wiki/%E6%8C%81%E6%9C%89%E5%AF%B9%E8%B1%A1)
 
 [十二、通过异常处理错误](https://github.com/yuanym123/java-notes/wiki/%E9%80%9A%E8%BF%87%E5%BC%82%E5%B8%B8%E5%A4%84%E7%90%86%E9%94%99%E8%AF%AF)
+
+[十三、字符串](https://github.com/yuanym123/java-notes/wiki/%E5%AD%97%E7%AC%A6%E4%B8%B2)
