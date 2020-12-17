@@ -19,3 +19,5 @@
 [十、内部类](https://github.com/yuanym123/java-notes/wiki/%E5%86%85%E9%83%A8%E7%B1%BB)
 
 [十一、持有对象](https://github.com/yuanym123/java-notes/wiki/%E6%8C%81%E6%9C%89%E5%AF%B9%E8%B1%A1)
+
+[十二、通过异常处理错误](https://github.com/yuanym123/java-notes/wiki/%E9%80%9A%E8%BF%87%E5%BC%82%E5%B8%B8%E5%A4%84%E7%90%86%E9%94%99%E8%AF%AF)
