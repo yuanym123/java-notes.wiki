@@ -23,3 +23,5 @@
 [十二、通过异常处理错误](https://github.com/yuanym123/java-notes/wiki/%E9%80%9A%E8%BF%87%E5%BC%82%E5%B8%B8%E5%A4%84%E7%90%86%E9%94%99%E8%AF%AF)
 
 [十三、字符串](https://github.com/yuanym123/java-notes/wiki/%E5%AD%97%E7%AC%A6%E4%B8%B2)
+
+[十四、类型信息](https://github.com/yuanym123/java-notes/wiki/%E7%B1%BB%E5%9E%8B%E4%BF%A1%E6%81%AF)
