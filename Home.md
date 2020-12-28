@@ -27,3 +27,5 @@
 [十四、类型信息](https://github.com/yuanym123/java-notes/wiki/%E7%B1%BB%E5%9E%8B%E4%BF%A1%E6%81%AF)
 
 [十五、泛型](https://github.com/yuanym123/java-notes/wiki/%E6%B3%9B%E5%9E%8B)
+
+[十六、数组](https://github.com/yuanym123/java-notes/wiki/%E6%95%B0%E7%BB%84)
