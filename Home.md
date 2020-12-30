@@ -30,12 +30,8 @@
 
 [十六、数组](https://github.com/yuanym123/java-notes/wiki/%E6%95%B0%E7%BB%84)
 
-[十七、容器深入研究]()
+[十七、容器深入研究](https://github.com/yuanym123/java-notes/wiki/%E5%AE%B9%E5%99%A8%E6%B7%B1%E5%85%A5%E7%A0%94%E7%A9%B6)
 
 [十八、Java I/O系统]()
 
 [十九、枚举类型]()
-
-[二十、注解]()
-
-[二十一、并发]()
